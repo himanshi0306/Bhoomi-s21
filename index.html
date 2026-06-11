@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Bhoomi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:ital,wght@1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- Premium Holographic Princess Palette ---
+           Lavender-Pink:   #C9A0CB
+           Sky Blue:        #9FCEEE
+           Pure White:      #FFFFFF
+           Pastel Pink:     #F4BBD7
+           Soft Periwinkle: #C6B5D8
+           Off-White:       #FCFDFE
+           Blush Pink:      #F5CCE7
+           Muted Orchid:    #A98BD1
+           Dark Velvet:     #21152B
+        ---------------------------------------------- */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #21152B;
+            background-image: linear-gradient(135deg, #21152B 0%, #a98bd140 40%, #c6b5d830 70%, #21152B 100%),
+                              radial-gradient(circle at 50% 20%, #f4bbd725 0%, transparent 50%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .screen {
+            display: none;
+            width: 100%;
+            max-width: 440px;
+            background: rgba(252, 253, 254, 0.1);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border-radius: 24px;
+            padding: 45px 30px;
+            box-shadow: 0 25px 55px rgba(33, 21, 43, 0.4), 
+                        inset 0 1px 3px rgba(255, 255, 255, 0.3),
+                        0 0 30px rgba(244, 187, 215, 0.15);
+            text-align: center;
+            border: 1px solid rgba(245, 204, 231, 0.3);
+            animation: fadeIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            z-index: 10;
+        }
+
+        @media (max-width: 480px) {
+            .screen {
+                padding: 35px 22px;
+                max-width: 100%;
+                max-height: 94vh;
+            }
+        }
+
+        .screen.active {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.96) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        /* --- Custom Premium Headings --- */
+        .royal-title {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: 600;
+            font-size: 2.5rem;
+            color: #FCFDFE;
+            text-shadow: 0 2px 12px rgba(33, 21, 43, 0.3);
+            line-height: 1.25;
+            margin-bottom: 22px;
+            letter-spacing: -0.5px;
+        }
+
+        .royal-title span {
+            font-family: 'Cinzel', serif;
+            font-style: normal;
+            font-size: 0.5em;
+            display: block;
+            letter-spacing: 5px;
+            color: #F4BBD7;
+            margin-bottom: 8px;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(244, 187, 215, 0.4);
+        }
+
+        .subtitle {
+            color: #FCFDFE;
+            opacity: 0.85;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.05rem;
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+
+        /* --- High-Fashion Soft Glam Buttons --- */
+        .btn {
+            background: linear-gradient(135deg, #A98BD1, #C9A0CB);
+            color: #FCFDFE;
+            font-family: 'Cinzel', serif;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 16px 36px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(169, 139, 209, 0.3), inset 0 1px 0 rgba(255,255,255,0.2);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            letter-spacing: 2.5px;
+            width: 100%;
+            max-width: 280px;
+            margin: 12px 0;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(244, 187, 215, 0.5);
+            background: linear-gradient(135deg, #F4BBD7, #A98BD1);
+            border-color: #FCFDFE;
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+
+        .btn-back {
+            background: transparent;
+            color: #F4BBD7;
+            border: 1px solid rgba(244, 187, 215, 0.4);
+            padding: 9px 24px;
+            font-size: 0.75rem;
+            border-radius: 50px;
+            width: auto;
+            margin-top: 24px;
+            box-shadow: none;
+        }
+
+        .btn-back:hover {
+            background: rgba(244, 187, 215, 0.15);
+            color: #FCFDFE;
+            border-color: #FCFDFE;
+        }
+
+        .btn:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+        }
+
+        /* --- Screen 1 Elements --- */
+        .tiara-icon {
+            font-size: 3.8rem;
+            margin: 10px 0 25px 0;
+            filter: drop-shadow(0 0 15px rgba(244, 187, 215, 0.7));
+            animation: fairyGlow 3s infinite ease-in-out;
+        }
+
+        @keyframes fairyGlow {
+            0%, 100% { filter: drop-shadow(0 0 10px rgba(244, 187, 215, 0.5)); transform: scale(1); }
+            50% { filter: drop-shadow(0 0 20px rgba(159, 206, 238, 0.8)); transform: scale(1.04); }
+        }
+
+        /* --- Secure Entry Screen --- */
+        .input-group {
+            margin: 20px 0;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .password-input {
+            width: 85%;
+            padding: 15px 22px;
+            font-size: 1.15rem;
+            border: 1px solid rgba(201, 160, 203, 0.5);
+            border-radius: 50px;
+            text-align: center;
+            outline: none;
+            color: #21152B;
+            background: rgba(252, 253, 254, 0.9);
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 2px;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+
+        .password-input:focus {
+            border-color: #A98BD1;
+            box-shadow: 0 0 15px rgba(169, 139, 209, 0.3);
+        }
+
+        .error-msg {
+            color: #F4BBD7;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.95rem;
+            margin-top: 14px;
+            display: none;
+            text-shadow: 0 1px 5px rgba(0,0,0,0.2);
+        }
+
+        /* --- Gift Selection Area --- */
+        .gifts-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            margin-top: 20px;
+            gap: 16px;
+        }
+
+        .gift-box-wrapper {
+            cursor: pointer;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            background: rgba(252, 253, 254, 0.15);
+            padding: 20px 26px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .gift-box-wrapper:hover {
+            border-color: #F5CCE7;
+            background: rgba(244, 187, 215, 0.25);
+            transform: scale(1.02) translateX(4px);
+        }
+
+        .gift-box {
+            font-size: 1.9rem;
+            margin-right: 22px;
+            user-select: none;
+            filter: drop-shadow(0 2px 5px rgba(0,0,0,0.1));
+        }
+
+        .gift-box-label {
+            font-family: 'Cinzel', serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #FCFDFE;
+            letter-spacing: 2px;
+        }
+
+        /* --- Audio Suite Frame --- */
+        .spotify-container {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(33, 21, 43, 0.3);
+            background: transparent;
+            margin-bottom: 5px;
+        }
+
+        /* --- Custom Letter Box Layout --- */
+        .letter-box {
+            background: rgba(252, 253, 254, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 16px;
+            padding: 30px 24px;
+            text-align: left;
+            max-height: 350px;
+            overflow-y: auto;
+            color: #21152B;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            width: 100%;
+            box-shadow: inset 0 0 15px rgba(169, 139, 209, 0.05), 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .letter-box p {
+            margin-bottom: 16px;
+        }
+
+        .letter-box strong {
+            font-family: 'Cinzel', serif;
+            font-style: normal;
+            color: #A98BD1;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .letter-signature {
+            margin-top: 25px;
+            border-top: 1px solid rgba(33, 21, 43, 0.1);
+            padding-top: 15px;
+        }
+
+        /* --- Camera Engine Configuration --- */
+        #videoContainer {
+            position: relative;
+            width: 100%;
+            max-width: 310px;
+            aspect-ratio: 1;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 18px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            border: 2px solid rgba(255,255,255,0.4);
+        }
+        
+        #video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transform: scaleX(-1);
+            background: #21152B;
+        }
+
+        #cameraError {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #FCFDFE;
+            text-align: center;
+            display: none;
+            font-size: 0.9rem;
+            width: 80%;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .live-preview-container {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            width: 100%;
+            margin: 20px 0 10px 0;
+            min-height: 95px;
+        }
+
+        .mini-polaroid-preview {
+            width: 75px;
+            background: #FCFDFE;
+            padding: 5px 5px 18px 5px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            border-radius: 2px;
+            animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.6); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .mini-polaroid-preview .huji-image-wrapper {
+            width: 100%;
+            aspect-ratio: 1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mini-polaroid-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .huji-effect {
+            filter: contrast(1.15) saturate(1.25) brightness(0.98);
+        }
+
+        /* --- Rich Polaroid Film Strip Overlay --- */
+        .polaroid-results-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(33, 21, 43, 0.95);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            overflow-y: auto;
+            padding: 30px 20px;
+        }
+
+        .polaroid-results-overlay.active {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .polaroid-strip {
+            background: #FCFDFE;
+            padding: 14px 14px 48px 14px;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: 190px;
+            margin: 20px auto;
+        }
+
+        .polaroid-image-container {
+            width: 100%;
+            aspect-ratio: 1;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .polaroid-strip img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- Premium CSS Chocolate & Cherry Cake --- */
+        .cake-wrapper {
+            position: relative;
+            width: 250px;
+            height: 230px;
+            margin: 25px auto 15px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .cake-stand {
+            width: 220px;
+            height: 12px;
+            background: linear-gradient(90deg, #C6B5D8, #FCFDFE, #C6B5D8);
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 2;
+        }
+
+        .cake-tier {
+            background: linear-gradient(135deg, #2D1A14, #1B0E0A); /* Luxury Dark Chocolate Base */
+            position: relative;
+            z-index: 3;
+            box-shadow: inset 0 4px 8px rgba(255,255,255,0.1), 0 6px 15px rgba(0,0,0,0.3);
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .tier-bottom {
+            width: 180px;
+            height: 75px;
+            border-radius: 14px 14px 4px 4px;
+        }
+
+        .tier-top {
+            width: 130px;
+            height: 60px;
+            border-radius: 12px 12px 4px 4px;
+            margin-bottom: -2px;
+        }
+
+        /* Glazed Frosting & Cherries Decor */
+        .chocolate-glaze {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 16px;
+            background: #110806;
+            border-radius: 12px 12px 0 0;
+        }
+
+        /* Premium Cherries Placement */
+        .cherry-decor {
+            position: absolute;
+            top: -12px;
+            font-size: 1.1rem;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+            line-height: 1;
+        }
+        .c-left { left: 10px; }
+        .c-center { left: 50%; transform: translateX(-50%); }
+        .c-right { right: 10px; }
+
+        /* The 3 Ritual Candles Structure */
+        .candles-container {
+            position: absolute;
+            top: -28px;
+            width: 75px;
+            height: 30px;
+            display: flex;
+            justify-content: space-between;
+            z-index: 5;
+        }
+
+        .candle {
+            width: 5px;
+            height: 28px;
+            background: linear-gradient(to bottom, #F4BBD7, #9FCEEE);
+            position: relative;
+            border-radius: 2px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .flame {
+            width: 7px;
+            height: 13px;
+            background: radial-gradient(circle at 50% 100%, #FFFFFF, #F4BBD7, #A98BD1);
+            border-radius: 50% 50% 30% 30%;
+            position: absolute;
+            top: -13px;
+            left: -1px;
+            box-shadow: 0 0 12px #F4BBD7, 0 0 20px #9FCEEE;
+            transition: opacity 0.15s ease-out, transform 0.15s ease-out;
+        }
+
+        /* Universal Celebration HUD */
+        .celebration-hud {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: #F4BBD7;
+            min-height: 45px;
+            margin-top: 15px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .hud-countdown {
+            font-size: 2.8rem;
+            color: #FCFDFE;
+            text-shadow: 0 0 20px rgba(244, 187, 215, 0.8);
+            animation: pulseCount 1s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes pulseCount {
+            from { transform: scale(0.92); opacity: 0.8; }
+            to { transform: scale(1.08); opacity: 1; }
+        }
+
+        /* --- Fullscreen Pastel Holographic Balloon Engine --- */
+        .balloon-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+            overflow: hidden;
+            display: none;
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -120px;
+            width: 55px;
+            height: 72px;
+            border-radius: 50% 50% 50% 50% / 42% 42% 58% 58%;
+            box-shadow: inset -6px -6px 15px rgba(0,0,0,0.08), 0 8px 20px rgba(169, 139, 209, 0.2);
+            animation: floatUp 6.5s cubic-bezier(0.3, 0.9, 0.4, 1) forwards;
+        }
+
+        .balloon::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-bottom: 6px solid rgba(255,255,255,0.4);
+        }
+
+        .balloon-string {
+            position: absolute;
+            bottom: -38px;
+            left: 50%;
+            width: 1px;
+            height: 38px;
+            background: rgba(252, 253, 254, 0.25);
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            12% { opacity: 0.9; }
+            100% { transform: translateY(-118vh) rotate(12deg); opacity: 0; }
+        }
+
+        @media print {
+            body { background: #ffffff !important; background-image: none !important; padding: 0 !important; }
+            .screen, .overlay-controls, .royal-title { display: none !important; }
+            .polaroid-results-overlay { position: absolute !important; top: 0 !important; left: 0 !important; width: 100% !important; display: block !important; background: transparent !important; padding: 0 !important; }
+            #printArea { display: block !important; width: 100% !important; }
+            .polaroid-strip { box-shadow: none !important; margin: 0 auto !important; width: 240px !important; padding-bottom: 70px !important; background: #FCFDFE !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="balloonCanvas" class="balloon-canvas"></div>
+
+    <div id="screen1" class="screen active">
+        <div class="tiara-icon">👑</div>
+        <h1 class="royal-title"><span>The Birthday Gala</span>Happy Birthday<br>Bhoomi</h1>
+        <button class="btn" onclick="nextScreen(2)">Enter the Pavilion</button>
+    </div>
+
+    <div id="screen2" class="screen">
+        <h2 class="royal-title"><span>Verification</span>Royal Guest List</h2>
+        <p class="subtitle">The passcode is a very special day for you.<br>(Format: DD-MM-YYYY)</p>
+        <div class="input-group">
+            <input type="text" id="passwordInput" class="password-input" placeholder="11-06-2005" maxlength="10">
+            <p id="errorMsg" class="error-msg">That entry does not match our guest list. Try again, princess. 🥂</p>
+        </div>
+        <button class="btn" onclick="checkPassword()">Unlock Lounge</button>
+    </div>
+
+    <div id="screen3" class="screen">
+        <h2 class="royal-title"><span>Curated Surprises</span>Select A Gift</h2>
+        <p class="subtitle">Three exceptional packages have been arranged in your honor. Reveal your experiences:</p>
+        <div class="gifts-container">
+            <div class="gift-box-wrapper" onclick="openGift('spotify')">
+                <div class="gift-box">🌸</div>
+                <div class="gift-box-label">The Birthday Soundtrack</div>
+            </div>
+            <div class="gift-box-wrapper" onclick="openGift('letter')">
+                <div class="gift-box">✉️</div>
+                <div class="gift-box-label">A Written Sentiment</div>
+            </div>
+            <div class="gift-box-wrapper" onclick="openGift('camera')">
+                <div class="gift-box">📸</div>
+                <div class="gift-box-label">The Photo Atelier</div>
+            </div>
+        </div>
+        
+        <hr style="border: 0; border-top: 1px solid rgba(245, 204, 231, 0.3); margin: 30px 0 15px 0; width: 100%;">
+        <button class="btn" style="background: linear-gradient(135deg, #F4BBD7, #C9A0CB); font-weight: 600;" onclick="prepareCakeScreen(); nextScreen(4);">Let's Cut the Cake 🎂</button>
+    </div>
+
+    <div id="gift-spotify" class="screen">
+        <h2 class="royal-title"><span>Auditory Euphoria</span>Birthday Vibes</h2>
+        <p class="subtitle">A custom arrangement of tracks curated exclusively for you.</p>
+        
+        <div class="spotify-container">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/11dHRikbyhTwxixFV2ZIrL?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <button class="btn btn-back" onclick="nextScreen(3)">Return to Lounge</button>
+    </div>
+
+    <div id="gift-letter" class="screen">
+        <h2 class="royal-title"><span>A Written Sentiment</span>From Me to You</h2>
+        <div class="letter-box">
+            <p><strong>Dearest Bhoomi,</strong></p>
+            <p>Happy 21st Birthday!</p>
+            <p>Cheers to 21 years of your life and to the 7–8 years of friendship we've shared. Looking back, I'm genuinely grateful to have had you as a part of my life. Through all the good times, disagreements, distance, and awkward conversations, you've always been someone I have cared about and valued as a friend.</p>
+            <p>No friendship is perfect, and ours certainly hasn't been. We've had our differences, moments when our opinions didn't align, and phases where life took us in different directions. But despite all of that, I want you to know that I have always wished the best for you. And no matter how much time passes, if you ever need me, I'll be there for you.</p>
+            <p>This gift is just a small gesture from my side to make your day a little more special. Today is about celebrating you, your journey, and the person you've become.</p>
+            <p>I know we haven't been as close as we once were, but I sincerely hope that we can put the past behind us and give this friendship another chance. I hope we can reconnect, create new memories, and build the kind of friendship we once shared.</p>
+            <p>If I've ever hurt you or made mistakes that affected you, I'm truly sorry. I hope you can forgive me, just as I have forgiven anything that may have come between us. Rather than remembering the things that went wrong, I'd love for us to remember the moments that went right—the times we supported each other, laughed together, and made each other feel valued.</p>
+            <p>Thank you for being a part of my life and for all the memories we've shared.</p>
+            <p>Wishing you happiness, success, good health, and everything you deserve in the years ahead.</p>
+            <div class="letter-signature">
+                <p>Happy Birthday once again, Bhoomi.</p>
+                <p style="color: #A98BD1; font-family: 'Cinzel', serif; font-style: normal; font-size: 0.9rem; letter-spacing: 2px;">Yours, Himanshi</p>
+            </div>
+        </div>
+        <button class="btn btn-back" onclick="nextScreen(3)">Return to Lounge</button>
+    </div>
+
+    <div id="gift-camera" class="screen">
+        <h2 class="royal-title"><span>Capture The Frame</span>Photo Atelier</h2>
+        <p class="subtitle" id="photoCount">Preserve 3 portraits for your souvenir film strip.</p>
+        
+        <div id="videoContainer">
+            <video id="video" autoplay playsinline></video>
+            <div id="cameraError">Atelier camera access requires permission.<br>Please allow access.</div>
+        </div>
+        <canvas id="canvas" style="display:none;"></canvas>
+        
+        <button class="btn" id="snapBtn" onclick="takeSnapshot()">Capture Frame</button>
+        
+        <div class="live-preview-container" id="livePreviews"></div>
+
+        <button class="btn btn-back" onclick="stopCamera(); nextScreen(3)">Return to Lounge</button>
+    </div>
+
+    <div id="screen4" class="screen">
+        <h2 class="royal-title" id="cakeMainHeader"><span>The Pavilion</span>Grand Patisserie</h2>
+        <p class="subtitle" id="cakeSubHeader">An exquisite dark chocolate double-tiered cake curated with cherries for the princess.</p>
+        
+        <div class="cake-wrapper">
+            <div class="cake-tier tier-top">
+                <div class="chocolate-glaze"></div>
+                <div class="cherry-decor c-center">🍒</div>
+                
+                <div class="candles-container">
+                    <div class="candle"><div class="flame" id="flame-1"></div></div>
+                    <div class="candle"><div class="flame" id="flame-2"></div></div>
+                    <div class="candle"><div class="flame" id="flame-3"></div></div>
+                </div>
+            </div>
+            <div class="cake-tier tier-bottom">
+                <div class="chocolate-glaze"></div>
+                <div class="cherry-decor c-left">🍒</div>
+                <div class="cherry-decor c-right">🍒</div>
+            </div>
+            <div class="cake-stand"></div>
+        </div>
+
+        <div class="celebration-hud" id="hudStatus">Ready for the Ritual</div>
+        
+        <button class="btn" id="actionCelebrationBtn" onclick="initiateCakeSequence()">Start Celebration</button>
+        <button class="btn btn-back" id="cakeBackBtn" onclick="nextScreen(3)">Return to Lounge</button>
+        
+        <button class="btn btn-back" id="postCeremonyBackBtn" onclick="clearBalloons(); nextScreen(3);" style="display: none; animation: fadeIn 0.5s ease forwards; margin-top: 15px;">Return to Pavilion 🌸</button>
+    </div>
+
+    <div id="polaroidOverlay" class="polaroid-results-overlay">
+        <div class="royal-title" style="color: #FCFDFE; text-shadow: none;">Your Keepsake Strip</div>
+        <div id="printArea">
+            <div id="stripResults" class="polaroid-strip"></div>
+        </div>
+        <div class="overlay-controls">
+            <button class="btn" onclick="printStrip()">Print Souvenir 🖨️</button>
+            <button class="btn btn-back" onclick="resetAndCloseCamera()" style="background: rgba(255, 255, 255, 0.1); color: #FCFDFE;">Retake Portraits</button>
+        </div>
+    </div>
+
+    <script>
+        let streamRef = null;
+        let photoCounter = 0;
+        const capturedImages = [];
+        let balloonTimer = null;
+
+        function nextScreen(screenNum) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            const targetScreen = document.getElementById(`screen${screenNum}`);
+            if(targetScreen) targetScreen.classList.add('active');
+        }
+
+        function checkPassword() {
+            const input = document.getElementById('passwordInput').value.trim();
+            const correctPass = "11-06-2005"; 
+            
+            if(input === correctPass) {
+                document.getElementById('errorMsg').style.display = 'none';
+                nextScreen(3);
+            } else {
+                document.getElementById('errorMsg').style.display = 'block';
+            }
+        }
+
+        function openGift(type) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            
+            if(type === 'spotify') {
+                document.getElementById('gift-spotify').classList.add('active');
+            } else if(type === 'letter') {
+                document.getElementById('gift-letter').classList.add('active');
+            } else if(type === 'camera') {
+                document.getElementById('gift-camera').classList.add('active');
+                startCamera();
+            }
+        }
+
+        async function startCamera() {
+            try {
+                if(streamRef) return; 
+                const constraints = {
+                    video: { facingMode: "user", width: { ideal: 640 }, height: { ideal: 640 } },
+                    audio: false
+                };
+                streamRef = await navigator.mediaDevices.getUserMedia(constraints);
+                const video = document.getElementById('video');
+                video.srcObject = streamRef;
+                document.getElementById('cameraError').style.display = 'none';
+            } catch (err) {
+                document.getElementById('cameraError').style.display = 'block';
+                console.error("Camera error:", err);
+            }
+        }
+
+        function stopCamera() {
+            if (streamRef) {
+                streamRef.getTracks().forEach(track => track.stop());
+                streamRef = null;
+            }
+        }
+
+        function takeSnapshot() {
+            if (photoCounter >= 3) return;
+
+            const video = document.getElementById('video');
+            const canvas = document.getElementById('canvas');
+            const context = canvas.getContext('2d');
+
+            const size = Math.min(video.videoWidth, video.videoHeight);
+            canvas.width = size;
+            canvas.height = size;
+
+            context.translate(canvas.width, 0);
+            context.scale(-1, 1);
+            
+            const sx = (video.videoWidth - size) / 2;
+            const sy = (video.videoHeight - size) / 2;
+            context.drawImage(video, sx, sy, size, size, 0, 0, size, size);
+
+            const dataUrl = canvas.toDataURL('image/jpeg', 0.95);
+            capturedImages.push(dataUrl);
+
+            const previewContainer = document.getElementById('livePreviews');
+            const miniPolaroid = document.createElement('div');
+            miniPolaroid.className = 'mini-polaroid-preview';
+            const imgWrapper = document.createElement('div');
+            imgWrapper.className = 'huji-image-wrapper huji-effect';
+            const imgEl = document.createElement('img');
+            imgEl.src = dataUrl;
+            
+            imgWrapper.appendChild(imgEl);
+            miniPolaroid.appendChild(imgWrapper);
+            previewContainer.appendChild(miniPolaroid);
+
+            photoCounter++;
+            document.getElementById('photoCount').innerText = `${3 - photoCounter} frames remaining.`;
+
+            if(photoCounter >= 3) {
+                document.getElementById('snapBtn').disabled = true;
+                setTimeout(() => {
+                    stopCamera();
+                    generatePolaroidStrip();
+                }, 900); 
+            }
+        }
+
+        function generatePolaroidStrip() {
+            const resultsDiv = document.getElementById('stripResults');
+            resultsDiv.innerHTML = ''; 
+            capturedImages.forEach(imgData => {
+                const imgContainer = document.createElement('div');
+                imgContainer.className = 'polaroid-image-container huji-image-wrapper huji-effect';
+                const imgElement = document.createElement('img');
+                imgElement.src = imgData;
+                imgContainer.appendChild(imgElement);
+                resultsDiv.appendChild(imgContainer);
+            });
+            document.getElementById('polaroidOverlay').classList.add('active');
+        }
+
+        function printStrip() {
+            setTimeout(() => { window.print(); }, 250);
+        }
+
+        function resetAndCloseCamera() {
+            photoCounter = 0;
+            capturedImages.length = 0;
+            document.getElementById('livePreviews').innerHTML = '';
+            document.getElementById('photoCount').innerText = "Preserve 3 portraits for your souvenir film strip.";
+            document.getElementById('snapBtn').disabled = false;
+            document.getElementById('polaroidOverlay').classList.remove('active');
+            openGift('camera'); 
+        }
+
+        /* --- Reset Screen State if re-entering --- */
+        function prepareCakeScreen() {
+            document.getElementById('cakeMainHeader').innerHTML = `<span>The Pavilion</span>Grand Patisserie`;
+            document.getElementById('cakeMainHeader').style.color = '#FCFDFE';
+            document.getElementById('cakeSubHeader').innerHTML = `An exquisite dark chocolate double-tiered cake curated with cherries for the princess.`;
+            document.getElementById('hudStatus').innerHTML = `Ready for the Ritual`;
+            document.getElementById('hudStatus').style.display = 'block';
+            document.getElementById('actionCelebrationBtn').style.display = 'block';
+            document.getElementById('cakeBackBtn').style.display = 'block';
+            document.getElementById('postCeremonyBackBtn').style.display = 'none';
+            
+            for (let i = 1; i <= 3; i++) {
+                const flame = document.getElementById(`flame-${i}`);
+                if (flame) {
+                    flame.style.opacity = '1';
+                    flame.style.transform = 'scale(1)';
+                }
+            }
+        }
+
+        /* --- Perfect Absolute Cake Cutting Automation Suite --- */
+        function initiateCakeSequence() {
+            const hud = document.getElementById('hudStatus');
+            const actionBtn = document.getElementById('actionCelebrationBtn');
+            const backBtn = document.getElementById('cakeBackBtn');
+
+            actionBtn.style.display = 'none';
+            backBtn.style.display = 'none';
+
+            let countdownValue = 3;
+            hud.innerHTML = `<span class="hud-countdown">${countdownValue}</span>`;
+
+            let countdownInterval = setInterval(() => {
+                countdownValue--;
+                if (countdownValue > 0) {
+                    hud.innerHTML = `<span class="hud-countdown">${countdownValue}</span>`;
+                } else {
+                    clearInterval(countdownInterval);
+                    
+                    // Display breath instruction immediately
+                    hud.innerHTML = `<span style="font-family:'Playfair Display'; font-style:italic; letter-spacing:0.5px; color:#F5CCE7;">Make a wish and blow...</span>`;
+                    
+                    // Precise, non-blocking 3-second delay loop matching request bounds
+                    setTimeout(() => {
+                        extinguishCandles();
+                    }, 3000);
+                }
+            }, 1000);
+        }
+
+        function extinguishCandles() {
+            // Absolute instant extinguish routine - strictly switches off display parameters
+            for (let i = 1; i <= 3; i++) {
+                const flame = document.getElementById(`flame-${i}`);
+                if (flame) {
+                    flame.style.opacity = '0';
+                    flame.style.transform = 'scale(0)';
+                }
+            }
+
+            document.getElementById('hudStatus').style.display = 'none';
+            
+            // Rewrite typography elements smoothly into Princess greeting states
+            const mainHeader = document.getElementById('cakeMainHeader');
+            const subHeader = document.getElementById('cakeSubHeader');
+            
+            mainHeader.innerHTML = `<span>Gala Suite</span>Happy Birthday, Bhoomi!`;
+            mainHeader.style.color = '#F4BBD7';
+            subHeader.innerHTML = `May your 21st year be completely filled with absolute magic, luxury, sweet memories, and endless happiness. ✨`;
+            
+            // Reveal the post-ceremony back button smoothly
+            document.getElementById('postCeremonyBackBtn').style.display = 'block';
+
+            // Fire up the high fashion pastel balloon canvas suite
+            spawnPremiumBalloons();
+        }
+
+        function spawnPremiumBalloons() {
+            const canvas = document.getElementById('balloonCanvas');
+            canvas.style.display = 'block';
+
+            // High-Fashion Custom Holographic Theme Color Array Mapping
+            const colorPalette = [
+                'linear-gradient(135deg, #C9A0CB, #F5CCE7)', // Soft Lavender Blush
+                'linear-gradient(135deg, #9FCEEE, #FCFDFE)', // Glass Sky Blue
+                'linear-gradient(135deg, #F4BBD7, #C6B5D8)', // Pastel Rose Silk
+                'linear-gradient(135deg, #A98BD1, #F5CCE7)'  // Shimmering Orchid
+            ];
+
+            balloonTimer = setInterval(() => {
+                const balloon = document.createElement('div');
+                balloon.className = 'balloon';
+                
+                const chosenGradient = colorPalette[Math.floor(Math.random() * colorPalette.length)];
+                balloon.style.background = chosenGradient;
+
+                const scaleFactor = (Math.random() * 0.4) + 0.8; // Safe fluid boundaries 0.8x to 1.2x
+                balloon.style.left = Math.random() * 92 + '%';
+                balloon.style.transform = `scale(${scaleFactor})`;
+                balloon.style.animationDuration = (Math.random() * 2.5) + 4.5 + 's'; // Float velocity parameters
+
+                const stringNode = document.createElement('div');
+                stringNode.className = 'balloon-string';
+                balloon.appendChild(stringNode);
+
+                canvas.appendChild(balloon);
+
+                // Safe automatic clean up of expired visual DOM elements
+                setTimeout(() => {
+                    balloon.remove();
+                }, 7000);
+            }, 280);
+        }
+
+        function clearBalloons() {
+            if (balloonTimer) {
+                clearInterval(balloonTimer);
+                balloonTimer = null;
+            }
+            const canvas = document.getElementById('balloonCanvas');
+            canvas.innerHTML = '';
+            canvas.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
